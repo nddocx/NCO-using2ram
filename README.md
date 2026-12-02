@@ -1,5 +1,7 @@
 # NCO-using2ram: SRAM-based Sine Generator, RTL-to-GDSII on SkyWater sky130
 
+**English** | [Tiếng Việt](README.vi.md)
+
 Physical implementation of a small numerically controlled oscillator (NCO) style sine generator. The design uses two OpenRAM SRAM macros as a sine lookup table. It was taken from netlist to GDSII with **OpenLane 2 / OpenROAD** on the **SkyWater sky130A** PDK.
 
 The final run meets timing at **192 MHz (5.2 ns)** in all analyzed corners, with **0 setup/hold violations, 0 routing DRC, 0 antenna violations, and clean LVS**.
